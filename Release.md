@@ -10,4 +10,7 @@
 1. Test building conda package locally: Run `conda build conda.recipe`
 1. Commit `spyder_unittest/__init__.py` and `conda.recipe/meta.yaml` and push to `spyder-ide` repo
 1. Copy `meta.yaml` to fork of `spyder-unittest-feedstock` and submit PR
-1. When automatic tests on PR finish successfully, ...
+1. When automatic tests on PR finish successfully, merge PR
+1. Wait for CI to build Conda package
+1. Copy: `anaconda copy conda-forge/spyder-unittest/x.y.z --to-owner spyder-ide`
+1. Test Conda package: Uninstall current plugin and run `conda install -c spuder-ide spyder-unittest`
