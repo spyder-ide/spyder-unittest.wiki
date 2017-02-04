@@ -9,6 +9,7 @@
 1. Update version number and hash in `conda.recipe/meta.yaml`
 1. Test building conda package locally: Run `conda build conda.recipe`
 1. Commit `spyder_unittest/__init__.py` and `conda.recipe/meta.yaml` and push to `spyder-ide` repo
+1. Change version number in `spyder_unittest/__init__.py` to `x.(y+1).dev0`, commit and push
 1. Copy `meta.yaml` to fork of `spyder-unittest-feedstock` and submit PR
 1. When automatic tests on PR finish successfully, merge PR
 1. Wait for CI to build Conda package
