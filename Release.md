@@ -9,9 +9,13 @@
 1. Update version number and hash in `conda.recipe/meta.yaml`
 1. Test building conda package locally: Run `conda build conda.recipe`
 1. Commit `spyder_unittest/__init__.py` and `conda.recipe/meta.yaml` and push to `spyder-ide` repo
-1. Change version number in `spyder_unittest/__init__.py` to `x.(y+1).dev0`, commit and push
+1. Change version number in `spyder_unittest/__init__.py` to `....dev0`, commit and push
 1. Copy `meta.yaml` to fork of `spyder-unittest-feedstock` and submit PR
 1. When automatic tests on PR finish successfully, merge PR
 1. Wait for CI to build Conda package
 1. Copy: `anaconda copy conda-forge/spyder-unittest/x.y.z --to-owner spyder-ide`
 1. Test Conda package: Uninstall current plugin and run `conda install -c spuder-ide spyder-unittest`
+1. Create a version tag on commit with version `x.y.z`: Run `git tag -a vx.y.z commit_id`
+1. Push version tag: Run `git push remote_name vx.y.z`
+1. Use GitHub to edit tag and publish release
+1. Announce release on Google Groups
