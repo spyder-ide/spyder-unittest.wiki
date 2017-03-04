@@ -1,3 +1,5 @@
+1. Generate changelog: Run `loghub spyder-ide/spyder-unittest --milestone vx.y.z`
+1. Edit changelog and commit
 1. Bump version number in `spyder_unittest/__init__.py`
 1. Create source distribution: Run `python setup.py sdist` in root
 1. Create wheel: Run `python setup.py bdist_wheel`
