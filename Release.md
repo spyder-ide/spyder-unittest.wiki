@@ -16,7 +16,7 @@
     1. Wait for bot to submit PR **or** edit `meta.yaml` in fork of `spyder-unittest-feedstock`, changing version number and hash computed with `sha256sum dist/spyder_unittest-x.y.z.tar.gz`, test with `conda build conda.recipe`, and submit PR
     1. When automatic tests on PR finish successfully, merge PR
     1. Wait for CI to build Conda package
-    1. Copy: `anaconda copy conda-forge/spyder-unittest/x.y.z --to-owner spyder-ide`
+    1. Copy: `anaconda copy conda-forge/spyder-unittest/x.y.z --to-owner spyder-ide` (needs the `anaconda-client` package)
     1. Test Conda package: Uninstall current plugin and run `conda install -c spuder-ide spyder-unittest`
 1. Push commits and version tag  to `spyder-ide` repo: Run `git push remote_name vx.y.z`
 1. Use GitHub to edit tag and publish release
